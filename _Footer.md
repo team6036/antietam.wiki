@@ -1,1 +1,0 @@
-[Control Panel Documentation](https://github.com/team6036/antietam/wiki/Control-Panel-Documentation)
